@@ -45,5 +45,5 @@ borderIineㅤMystreetedㅤlovethreatㅤinfugueㅤS0ULCAPTXREㅤyouthintheshade�
 oneㅤofㅤmyㅤfavㅤparasitesㅤ♡
 </p>
 <p align="center">
-  <img width="440" src="https://files.catbox.moe/6aciuz.png" alt="sofro">
+  <img width="400" src="https://files.catbox.moe/6aciuz.png" alt="sofro">
 </p>
